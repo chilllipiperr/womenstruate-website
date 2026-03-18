@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Womenstruate | Periods. On Your Terms.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Placeholder for Google Maps API if needed, but we will use an iframe for simplicity as per common practice unless specified otherwise. -->
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Womenstruate<span class="logo-dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#sustainability">Sustainability</a></li>
+                <li><a href="#impact">Impact</a></li>
+                <li><a href="#learn">Learn</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cart-toggle">
+                    Cart (<span id="cart-count">0</span>)
+                </button>
+            </div>
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-content">
+            <span class="tagline">We Menstruate.</span>
+            <h1>Periods. On Your Terms.</h1>
+            <a href="#shop" class="btn btn-primary">Shop Now</a>
+        </div>
+    </header>
+
+    <!-- Product Carousel Section -->
+    <section id="shop" class="section products-section">
+        <div class="container">
+            <h2 class="section-title">Shop Your Fit</h2>
+            <div class="product-carousel" id="product-carousel">
+                <!-- Product Card: Small -->
+                <div class="product-card" data-id="small-cup" data-price="299" data-name="Small Cup">
+                    <img src="https://i.postimg.cc/DZbtMcMt/Chat-GPT-Image-Feb-15-2026-10-27-15-PM.png" alt="Small Cup"
+                        class="product-image">
+                    <div class="product-info">
+                        <h3>Small Cup</h3>
+                        <p class="price">₹299</p>
+                        <p class="specs">38mm width • 55mm height • 16ml</p>
+                        <ul class="features-list">
+                            <li>Ideal for teens</li>
+                            <li>Light flow</li>
+                            <li>First-time users</li>
+                        </ul>
+                        <div class="dropdown">
+                            <button class="dropdown-btn">Who Is This Size For? <span>+</span></button>
+                            <div class="dropdown-content">
+                                <p>Best for teenagers or those with a smaller build. Perfect for light flow days or if
+                                    you have never given birth.</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product Card: Medium -->
+                <div class="product-card" data-id="medium-cup" data-price="399" data-name="Medium Cup">
+                    <img src="https://i.postimg.cc/gJkxyntr/Chat-GPT-Image-Feb-16-2026-01-01-04-AM.png" alt="Medium Cup"
+                        class="product-image">
+                    <div class="product-info">
+                        <h3>Medium Cup</h3>
+                        <p class="price">₹399</p>
+                        <p class="specs">42mm width • 59mm height • 21ml</p>
+                        <ul class="features-list">
+                            <li>Regular flow</li>
+                            <li>Standard fit</li>
+                            <li>Active lifestyle</li>
+                        </ul>
+                        <div class="dropdown">
+                            <button class="dropdown-btn">Who Is This Size For? <span>+</span></button>
+                            <div class="dropdown-content">
+                                <p>Standard size for most users. Suitable for those with regular flow and who have not
+                                    given birth vaginally.</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product Card: Large -->
+                <div class="product-card" data-id="large-cup" data-price="499" data-name="Large Cup">
+                    <img src="https://i.postimg.cc/02LJg5rv/Chat-GPT-Image-Feb-16-2026-01-01-49-AM.png" alt="Large Cup"
+                        class="product-image">
+                    <div class="product-info">
+                        <h3>Large Cup</h3>
+                        <p class="price">₹499</p>
+                        <p class="specs">46mm width • 63mm height • 26ml</p>
+                        <ul class="features-list">
+                            <li>Heavy flow</li>
+                            <li>High capacity</li>
+                            <li>Post-birth</li>
+                        </ul>
+                        <div class="dropdown">
+                            <button class="dropdown-btn">Who Is This Size For? <span>+</span></button>
+                            <div class="dropdown-content">
+                                <p>Designed for heavy flow days or for users who have given birth vaginally.</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Care Essentials Section -->
+    <section class="section care-section" style="background-color: #fff;">
+        <div class="container">
+            <h2 class="section-title">Care Essentials</h2>
+            <div class="grid grid-3">
+                <div class="care-card" data-id="sterilizer" data-price="1299" data-name="Sterilizer">
+                    <img src="https://mir-s3-cdn-cf.behance.net/project_modules/disp/a78edc110528733.5ff02909d0dd2.jpg"
+                        alt="Sterilizer" class="care-image">
+                    <h3>Sterilizer</h3>
+                    <p class="price">₹1299</p>
+                    <button class="btn btn-outline add-to-cart">Add to Cart</button>
+                </div>
+                <div class="care-card" data-id="wash" data-price="199" data-name="Intimate Wash">
+                    <img src="https://i.postimg.cc/zX1VptQm/Chat-GPT-Image-Feb-16-2026-01-05-46-AM.png"
+                        alt="Intimate Wash" class="care-image">
+                    <h3>Intimate Wash</h3>
+                    <p class="price">₹199</p>
+                    <button class="btn btn-outline add-to-cart">Add to Cart</button>
+                </div>
+                <div class="care-card" data-id="pouch" data-price="149" data-name="Carry Pouch">
+                    <img src="https://i.postimg.cc/KzwQdSMJ/Chat-GPT-Image-Feb-16-2026-01-15-27-AM.png"
+                        alt="Carry Pouch" class="care-image">
+                    <h3>Carry Pouch</h3>
+                    <p class="price">₹149</p>
+                    <button class="btn btn-outline add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sustainability Section -->
+    <section id="sustainability" class="section sustainability-section">
+        <div class="container">
+            <h2 class="section-title">Better for You. Better for the Planet.</h2>
+            <div class="grid grid-4 icon-grid">
+                <div class="icon-box">
+                    <div class="icon-circle">🌱</div>
+                    <p>Replaces 2000+ pads</p>
+                </div>
+                <div class="icon-box">
+                    <div class="icon-circle">⏳</div>
+                    <p>Reusable for 5 years</p>
+                </div>
+                <div class="icon-box">
+                    <div class="icon-circle">💰</div>
+                    <p>Saves ₹25,000+</p>
+                </div>
+                <div class="icon-box">
+                    <div class="icon-circle">🌊</div>
+                    <p>Zero Waste</p>
+                </div>
+            </div>
+            <p class="medical-grade-text">Made from 100% Medical-Grade Silicone</p>
+        </div>
+    </section>
+
+    <!-- Social Impact Section -->
+    <section id="impact" class="section impact-section">
+        <div class="container text-center">
+            <h2 class="section-title">Every Purchase Makes a Difference.</h2>
+            <p class="impact-text">
+                Womenstruate supports menstrual equity. A portion of every purchase is used to donate menstrual cups
+                and hygiene education to underprivileged girls who lack access to safe menstrual products.
+            </p>
+            <div class="impact-highlight">
+                <span>Buy One, Support One</span>
+            </div>
+            <button class="btn btn-primary">Learn More</button>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <div class="grid grid-4 steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <p>Choose your size</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <p>Insert comfortably</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <p>Wear for 8–10 hours</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <p>Wash, sterilize, reuse</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section (Accordion) -->
+    <section id="learn" class="section education-section">
+        <div class="container narrow-container">
+            <h2 class="section-title">Learn & FAQs</h2>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">What size is right?</button>
+                    <div class="accordion-body">
+                        <p>Choosing the right size depends on your flow intensity, age, and whether you have given birth
+                            vaginally. Check our "Shop Your Fit" section for specific guidance on Small, Medium, and
+                            Large cups.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">How to insert (step-by-step guide)</button>
+                    <div class="accordion-body">
+                        <img src="https://cdn.shopify.com/s/files/1/0670/0905/2987/files/three-different-menstrual-cup-flding-techniques.jpg?v=1689765936"
+                            alt="Folding Techniques" class="guide-image"
+                            style="width: 100%; border-radius: 8px; margin-bottom: 16px;">
+                        <ol>
+                            <li>Wash your hands thoroughly.</li>
+                            <li>Fold the cup using the C-fold or Punch-down method.</li>
+                            <li>Relax your muscles and gently guide the cup into your vagina.</li>
+                            <li>Once inside, let it pop open to create a seal.</li>
+                        </ol>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">Cleaning guide</button>
+                    <div class="accordion-body">
+                        <p>Boil your cup for 5-7 minutes before the first use and between cycles. During your cycle,
+                            wash it with mild soap and water (or our Intimate Wash) every time you empty it.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">Myth vs Facts</button>
+                    <div class="accordion-body">
+                        <p><strong>Myth:</strong> It can get lost inside you.<br><strong>Fact:</strong> Your cervix acts
+                            as a barrier, so the cup cannot get lost.</p>
+                        <p><strong>Myth:</strong> It's uncomfortable.<br><strong>Fact:</strong> When inserted correctly,
+                            you shouldn't feel it at all.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section map-section">
+        <div class="container">
+            <h2 class="section-title">Womenstruate Awareness Marathon – Mumbai</h2>
+            <p class="text-center mb-2">Join our annual marathon promoting menstrual health awareness and
+                sustainability.</p>
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.11609823277!2d72.74109995701775!3d19.08219783958221!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c6306644edc1%3A0x5da4ed8f8d648c69!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1709666666666!5m2!1sen!2sin"
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#sustainability">Sustainability</a></li>
+                    <li><a href="#impact">Donate</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#">FB</a>
+                    <a href="#">IG</a>
+                    <a href="#">TW</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Womenstruate. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" id="close-cart">×</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Items will be populated by JS -->
+            <p class="empty-msg">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="subtotal">
+                <span>Subtotal:</span>
+                <span id="cart-total">₹0</span>
+            </div>
+            <button class="btn btn-primary btn-block">Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
